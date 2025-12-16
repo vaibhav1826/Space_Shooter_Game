@@ -1,4 +1,4 @@
-package SpaceShooting;
+package spaceshooting;
 
 import java.awt.*;
 import java.util.ArrayList;

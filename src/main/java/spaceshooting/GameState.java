@@ -1,4 +1,4 @@
-package SpaceShooting;
+package spaceshooting;
 
 public class GameState {
     private boolean gameOver;

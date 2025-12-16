@@ -1,4 +1,4 @@
-package SpaceShooting;
+package spaceshooting;
 
 import javax.swing.*;
 import java.awt.*;

@@ -1,4 +1,4 @@
-package SpaceShooting;
+package spaceshooting;
 
 //Simple sound manager - in a real game you would load and play sound files
 public class SoundManager {
